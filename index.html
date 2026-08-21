@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+<nav class="navbar">
+
+<div class="logo">
+<i class="fa-solid fa-graduation-cap"></i>
+StudentMS
+</div>
+
+<ul class="nav-links">
+
+<li><a href="#home">Home</a></li>
+<li><a href="#dashboard">Dashboard</a></li>
+<li><a href="#register">Register</a></li>
+<li><a href="#students">Students</a></li>
+<li><a href="#about">About</a></li>
+
+</ul>
+
+<button id="darkModeBtn">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+</nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>Student Management System</h1>
+
+<p>
+Manage student records easily with a modern dashboard.
+</p>
+
+<a href="#register" class="hero-btn">
+Register Student
+</a>
+
+</div>
+
+</section>
+
+<!-- ================= DASHBOARD ================= -->
+
+<section id="dashboard" class="dashboard">
+
+<h2>Dashboard</h2>
+
+<div class="cards">
+
+<div class="card">
+<i class="fa-solid fa-users"></i>
+<h3>Total Students</h3>
+<h1 id="totalStudents">0</h1>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-user-graduate"></i>
+<h3>Male</h3>
+<h1 id="maleStudents">0</h1>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-user"></i>
+<h3>Female</h3>
+<h1 id="femaleStudents">0</h1>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-chart-line"></i>
+<h3>Average Age</h3>
+<h1 id="averageAge">0</h1>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= REGISTER ================= -->
+
+<section id="register" class="register">
+
+<h2>Register Student</h2>
+
+<form id="studentForm">
+
+<div class="grid">
+
+<input
+type="text"
+id="studentId"
+placeholder="Student ID"
+required>
+
+<input
+type="text"
+id="studentName"
+placeholder="Full Name"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="Email"
+required>
+
+<input
+type="text"
+id="phone"
+placeholder="Phone Number"
+required>
+
+<input
+type="number"
+id="age"
+placeholder="Age"
+required>
+
+<select id="gender">
+
+<option>Male</option>
+
+<option>Female</option>
+
+</select>
+
+<input
+type="text"
+id="course"
+placeholder="Course"
+required>
+
+<input
+type="text"
+id="department"
+placeholder="Department"
+required>
+
+<input
+type="text"
+id="year"
+placeholder="Year"
+required>
+
+<input
+type="file"
+id="photo"
+accept="image/*">
+
+</div>
+
+<textarea
+id="address"
+placeholder="Address">
+</textarea>
+
+<div class="buttons">
+
+<button type="submit">
+Add Student
+</button>
+
+<button
+type="reset"
+class="reset">
+Reset
+</button>
+
+</div>
+
+</form>
+
+</section>
+
+<!-- ================= SEARCH ================= -->
+
+<section class="search-section">
+
+<input
+type="text"
+id="search"
+placeholder="Search Student...">
+
+</section>
+
+<!-- ================= TABLE ================= -->
+
+<section
+id="students"
+class="students">
+
+<h2>Student Records</h2>
+
+<div class="table-container">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Photo</th>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>Phone</th>
+
+<th>Gender</th>
+
+<th>Course</th>
+
+<th>Department</th>
+
+<th>Age</th>
+
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="studentTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section
+id="about"
+class="about">
+
+<h2>About Project</h2>
+
+<p>
+
+This Student Management System helps educational institutions manage student records efficiently. It supports CRUD operations, searching, dashboard statistics, and persistent data using Local Storage.
+
+</p>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+© 2026 Student Management System | Developed by Ravi Kumar
+
+</p>
+
+</footer>
+
+<!-- Toast -->
+
+<div
+id="toast"
+class="toast">
+Success
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
